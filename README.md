@@ -10,6 +10,14 @@
 
 A one-page A4 resume for real estate sales and leasing managers with several years of experience in India. A strip of four plain numbers (deals, value closed, occupancy, years) sits right under the header, each job has a portfolio line with area leased, value closed and clients, and listings read as two-line entries with size, term and rent. Dark blue-green headings in a display serif over a clean sans body, no photo, and it reads well in applicant tracking systems and in black and white.
 
+## Who this is for
+
+A one-page A4 resume for real estate sales and leasing managers with several years of experience in India.
+
+## Keywords
+
+Leasehold resume template, Leasehold resume, A4 resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
